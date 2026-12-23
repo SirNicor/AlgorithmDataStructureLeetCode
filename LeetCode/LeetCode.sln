@@ -1,65 +1,65 @@
 ﻿Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainsDuplicate", "ContainsDuplicate\ContainsDuplicate.csproj", "{BE8CBFD0-891C-468E-B720-AB466E5934E8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainsDuplicate", "ArraysHashingPattern\ContainsDuplicate\ContainsDuplicate.csproj", "{BE8CBFD0-891C-468E-B720-AB466E5934E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainsDuplicateTwo", "ContainsDuplicateTwo\ContainsDuplicateTwo.csproj", "{E9C18750-5801-4C6D-A160-A9FA9C10174D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainsDuplicateTwo", "ArraysHashingPattern\ContainsDuplicateTwo\ContainsDuplicateTwo.csproj", "{E9C18750-5801-4C6D-A160-A9FA9C10174D}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoveDuplicatesFromSortedArray", "RemoveDuplicatesFromSortedArray\RemoveDuplicatesFromSortedArray.csproj", "{DFF03691-CCF4-48F9-99A0-87432DDDEEA5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributeElementsIntoTwoArraysI", "DistributeElementsIntoTwoArraysI\DistributeElementsIntoTwoArraysI.csproj", "{585C62D0-086D-4763-AE1F-856E9BDC629E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributeElementsIntoTwoArraysI", "ContestMisc\DistributeElementsIntoTwoArraysI\DistributeElementsIntoTwoArraysI.csproj", "{585C62D0-086D-4763-AE1F-856E9BDC629E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoveElement", "RemoveElement\RemoveElement.csproj", "{2618B1B8-5E81-4BCB-816D-C932DDF9EFD5}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Two Sum", "Two Sum\Two Sum.csproj", "{ABDD5828-4CDF-4C1E-BB42-630BC01F9F9F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidAnagram", "ValidAnagram\ValidAnagram.csproj", "{CA41A622-1165-4F29-A651-8A89BAA280FC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidAnagram", "ArraysHashingPattern\ValidAnagram\ValidAnagram.csproj", "{CA41A622-1165-4F29-A651-8A89BAA280FC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoveZeroes", "MoveZeroes\MoveZeroes.csproj", "{03CF373A-FDB0-4F13-916F-D39DB39DA2CA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoveZeroes", "TwoPointersPattern\MoveZeroes\MoveZeroes.csproj", "{03CF373A-FDB0-4F13-916F-D39DB39DA2CA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MajorityElement", "MajorityElement\MajorityElement.csproj", "{693BED05-0EB1-469E-BEB3-CF33779761BC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MajorityElement", "ArraysHashingPattern\MajorityElement\MajorityElement.csproj", "{693BED05-0EB1-469E-BEB3-CF33779761BC}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MergeSortedArray", "MergeSortedArray\MergeSortedArray.csproj", "{DE8FCC9B-6158-4B83-B78B-DEAEE524DB0B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReverseString", "ReverseString\ReverseString.csproj", "{2AD19F2E-3FAA-4C20-8C52-C266A93FF61E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReverseString", "TwoPointersPattern\ReverseString\ReverseString.csproj", "{2AD19F2E-3FAA-4C20-8C52-C266A93FF61E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidPalindrome", "ValidPalindrome\ValidPalindrome.csproj", "{B344B6C0-54AF-43CC-B0E6-5FD6629AA33A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Smallest Missing Multiple of K", "Smallest Missing Multiple of K\Smallest Missing Multiple of K.csproj", "{2E51BCBD-9FE9-4BEB-A751-7CE411B24187}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Smallest Missing Multiple of K", "ContestMisc\Smallest Missing Multiple of K\Smallest Missing Multiple of K.csproj", "{2E51BCBD-9FE9-4BEB-A751-7CE411B24187}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConstructUniformParityArrayI", "ConstructUniformParityArrayI\ConstructUniformParityArrayI.csproj", "{A659E315-131D-42C6-95A6-5BF57DAF7307}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConstructUniformParityArrayI", "ContestMisc\ConstructUniformParityArrayI\ConstructUniformParityArrayI.csproj", "{A659E315-131D-42C6-95A6-5BF57DAF7307}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmallestStableIndexII", "SmallestStableIndexII\SmallestStableIndexII.csproj", "{9D35991D-F476-412E-8BA7-32EDEDEEB622}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmallestStableIndexII", "ContestMisc\SmallestStableIndexII\SmallestStableIndexII.csproj", "{9D35991D-F476-412E-8BA7-32EDEDEEB622}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BinarySearch", "BinarySearch\BinarySearch.csproj", "{98DB16F5-AC7D-45A8-97F7-F9DF33EF531A}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchInsertPosition", "SearchInsertPosition\SearchInsertPosition.csproj", "{D0582DB4-589A-4D32-A0A3-43B4667DCB04}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindSmallestLetterGreaterThanTarget", "FindSmallestLetterGreaterThanTarget\FindSmallestLetterGreaterThanTarget.csproj", "{BD5C7806-70C9-4158-BAFD-F99BD6644FB1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindSmallestLetterGreaterThanTarget", "BinarySearchPattern\FindSmallestLetterGreaterThanTarget\FindSmallestLetterGreaterThanTarget.csproj", "{BD5C7806-70C9-4158-BAFD-F99BD6644FB1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountNegativeNumbersinaSortedMatrix", "CountNegativeNumbersinaSortedMatrix\CountNegativeNumbersinaSortedMatrix.csproj", "{F2089C7F-24FE-45EE-968C-4B511C17F0FB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountNegativeNumbersinaSortedMatrix", "BinarySearchPattern\CountNegativeNumbersinaSortedMatrix\CountNegativeNumbersinaSortedMatrix.csproj", "{F2089C7F-24FE-45EE-968C-4B511C17F0FB}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindFirstandLastPositionofElementinSortedArrayConsoleApp1", "FindFirstandLastPositionofElementinSortedArrayConsoleApp1\FindFirstandLastPositionofElementinSortedArrayConsoleApp1.csproj", "{49B3ADBF-EA86-4A79-8317-9A25FA061C4E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountCommasinRange", "CountCommasinRange\CountCommasinRange.csproj", "{EEEBFC1B-E59E-40C6-9323-A6958520DEAC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountCommasinRange", "ContestMisc\CountCommasinRange\CountCommasinRange.csproj", "{EEEBFC1B-E59E-40C6-9323-A6958520DEAC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmallestStableIndexIe", "SmallestStableIndexIe\SmallestStableIndexIe.csproj", "{3CC0F17F-65F2-4C88-871B-9A65C2E23CEE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmallestStableIndexIe", "ContestMisc\SmallestStableIndexIe\SmallestStableIndexIe.csproj", "{3CC0F17F-65F2-4C88-871B-9A65C2E23CEE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountCommasinRangeII", "CountCommasinRangeII\CountCommasinRangeII.csproj", "{29A31283-B022-4C3F-B274-AF72EAC1C5B9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountCommasinRangeII", "ContestMisc\CountCommasinRangeII\CountCommasinRangeII.csproj", "{29A31283-B022-4C3F-B274-AF72EAC1C5B9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessNumber", "GuessNumber\GuessNumber.csproj", "{101EAD0A-A786-4B83-9BB0-8AEF34BA678D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessNumber", "BinarySearchPattern\GuessNumber\GuessNumber.csproj", "{101EAD0A-A786-4B83-9BB0-8AEF34BA678D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxSubArray", "MaxSubArray\MaxSubArray.csproj", "{64369C9C-0BC9-4D8F-9C01-21F25316AE22}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxSubArray", "DynamicProgrammingPattern\MaxSubArray\MaxSubArray.csproj", "{64369C9C-0BC9-4D8F-9C01-21F25316AE22}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unique3DigitEvenNumbers", "Unique3DigitEvenNumbers\Unique3DigitEvenNumbers.csproj", "{38075014-EDEB-4227-892A-BD107453974E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unique3DigitEvenNumbers", "ContestMisc\Unique3DigitEvenNumbers\Unique3DigitEvenNumbers.csproj", "{38075014-EDEB-4227-892A-BD107453974E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidPerfectSquare", "ValidPerfectSquare\ValidPerfectSquare.csproj", "{59BB1B10-A133-4D7E-81B2-CD76599CCF30}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidPerfectSquare", "BinarySearchPattern\ValidPerfectSquare\ValidPerfectSquare.csproj", "{59BB1B10-A133-4D7E-81B2-CD76599CCF30}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sqrt", "Sqrt\Sqrt.csproj", "{8517F1EB-A0C4-4AB7-8C58-E51C693B1E8C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrangingCoins", "ArrangingCoins\ArrangingCoins.csproj", "{5157100F-31CF-4927-8FB8-88CEDA62C8B4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrangingCoins", "BinarySearchPattern\ArrangingCoins\ArrangingCoins.csproj", "{5157100F-31CF-4927-8FB8-88CEDA62C8B4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BestTimeToBuyAndSellStock", "BestTimeToBuyAndSellStock\BestTimeToBuyAndSellStock.csproj", "{58D6015B-4803-4881-A2D6-3E0F73D06F1C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BestTimeToBuyAndSellStock", "ArraysHashingPattern\BestTimeToBuyAndSellStock\BestTimeToBuyAndSellStock.csproj", "{58D6015B-4803-4881-A2D6-3E0F73D06F1C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RectangleOverlap", "RectangleOverlap\RectangleOverlap.csproj", "{0E511EEB-0EDE-41EB-80A5-5432A8DB3E55}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RectangleOverlap", "ContestMisc\RectangleOverlap\RectangleOverlap.csproj", "{0E511EEB-0EDE-41EB-80A5-5432A8DB3E55}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TwoSum2", "TwoSum2\TwoSum2.csproj", "{680A8873-AD96-4972-98B3-E5105AC7C541}"
 EndProject
@@ -67,37 +67,39 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3Sum", "3Sum\3Sum.csproj", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainerWithMostWater", "ContainerWithMostWater\ContainerWithMostWater.csproj", "{8E76BD98-3F7E-4B96-A1BC-DDED1F8C19D0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LongestSubstringWithoutRepeatingCharacters", "LongestSubstringWithoutRepeatingCharacters\LongestSubstringWithoutRepeatingCharacters.csproj", "{50778330-36CC-4841-BE83-1B3FF809A87B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LongestSubstringWithoutRepeatingCharacters", "SlidingWindowPattern\LongestSubstringWithoutRepeatingCharacters\LongestSubstringWithoutRepeatingCharacters.csproj", "{50778330-36CC-4841-BE83-1B3FF809A87B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LongestRepeatingCharacterReplacement", "LongestRepeatingCharacterReplacement\LongestRepeatingCharacterReplacement.csproj", "{DBB73571-BC44-4CA9-ABE4-EF86339CB7DD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LongestRepeatingCharacterReplacement", "SlidingWindowPattern\LongestRepeatingCharacterReplacement\LongestRepeatingCharacterReplacement.csproj", "{DBB73571-BC44-4CA9-ABE4-EF86339CB7DD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindSubarraysWithEqualSum", "FindSubarraysWithEqualSum\FindSubarraysWithEqualSum.csproj", "{E04E05BF-5D52-4EAE-8AE8-781AB4E72E48}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindSubarraysWithEqualSum", "ArraysHashingPattern\FindSubarraysWithEqualSum\FindSubarraysWithEqualSum.csproj", "{E04E05BF-5D52-4EAE-8AE8-781AB4E72E48}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindTwoNonoverlappingSubarraysWithTargetSum", "FindTwoNonoverlappingSubarraysWithTargetSum\FindTwoNonoverlappingSubarraysWithTargetSum.csproj", "{383FF482-1622-4E97-875B-2998F325712C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindTwoNonoverlappingSubarraysWithTargetSum", "PrefixSumPattern\FindTwoNonoverlappingSubarraysWithTargetSum\FindTwoNonoverlappingSubarraysWithTargetSum.csproj", "{383FF482-1622-4E97-875B-2998F325712C}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3SumClosest", "3SumClosest\3SumClosest.csproj", "{CBBB5477-C5BB-463F-B52E-CEBFB5FCA1BF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaximumAverageSubarray1", "MaximumAverageSubarray1\MaximumAverageSubarray1.csproj", "{C164C98C-35DC-4FD3-B52C-63B38DA5BAB4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaximumAverageSubarray1", "SlidingWindowPattern\MaximumAverageSubarray1\MaximumAverageSubarray1.csproj", "{C164C98C-35DC-4FD3-B52C-63B38DA5BAB4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReverseDegreeofaString", "ReverseDegreeofaString\ReverseDegreeofaString.csproj", "{807E5F81-712A-4BBC-92EF-B13B37EE0FDE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReverseDegreeofaString", "ContestMisc\ReverseDegreeofaString\ReverseDegreeofaString.csproj", "{807E5F81-712A-4BBC-92EF-B13B37EE0FDE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimumWindowSubstring", "MinimumWindowSubstring\MinimumWindowSubstring.csproj", "{C0883F0A-AC02-47DB-A786-E85816414786}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimumWindowSubstring", "SlidingWindowPattern\MinimumWindowSubstring\MinimumWindowSubstring.csproj", "{C0883F0A-AC02-47DB-A786-E85816414786}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Valid Parentheses", "Valid Parentheses\Valid Parentheses.csproj", "{46330060-4CC7-4AD9-9738-3BB6F650BB5A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Valid Parentheses", "StackPattern\Valid Parentheses\Valid Parentheses.csproj", "{46330060-4CC7-4AD9-9738-3BB6F650BB5A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Subarray Product Less Than K", "Subarray Product Less Than K\Subarray Product Less Than K.csproj", "{E9CEF132-D246-4AA7-8D0C-24B3D779CB13}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Subarray Product Less Than K", "SlidingWindowPattern\Subarray Product Less Than K\Subarray Product Less Than K.csproj", "{E9CEF132-D246-4AA7-8D0C-24B3D779CB13}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductofArrayExceptSelf", "ProductofArrayExceptSelf\ProductofArrayExceptSelf.csproj", "{333436F7-5B3F-4C19-801B-8F3866498A84}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductofArrayExceptSelf", "PrefixSumPattern\ProductofArrayExceptSelf\ProductofArrayExceptSelf.csproj", "{333436F7-5B3F-4C19-801B-8F3866498A84}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maximum Product Subarray", "Maximum Product Subarray\Maximum Product Subarray.csproj", "{B52BD356-98C5-455F-8D0F-47AE1AAA4217}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maximum Product Subarray", "DynamicProgrammingPattern\Maximum Product Subarray\Maximum Product Subarray.csproj", "{B52BD356-98C5-455F-8D0F-47AE1AAA4217}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenerateParentheses", "GenerateParentheses\GenerateParentheses.csproj", "{CB0C1B36-F84F-4361-820D-B2A2817C07C3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenerateParentheses", "BacktrackingPattern\GenerateParentheses\GenerateParentheses.csproj", "{CB0C1B36-F84F-4361-820D-B2A2817C07C3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LongestValidParentheses", "LongestValidParentheses\LongestValidParentheses.csproj", "{9422C0FF-6B92-428C-B09E-FDFE29D7110D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LongestValidParentheses", "StackPattern\LongestValidParentheses\LongestValidParentheses.csproj", "{9422C0FF-6B92-428C-B09E-FDFE29D7110D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidParenthesisString", "ValidParenthesisString\ValidParenthesisString.csproj", "{052B3BDE-E3EE-47ED-AF54-E3B489D57A47}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidParenthesisString", "StackPattern\ValidParenthesisString\ValidParenthesisString.csproj", "{052B3BDE-E3EE-47ED-AF54-E3B489D57A47}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScoreofParentheses", "ScoreofParentheses\ScoreofParentheses.csproj", "{DA2783A2-2A4F-41B7-B9D6-760C10BD94A5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScoreofParentheses", "StackPattern\ScoreofParentheses\ScoreofParentheses.csproj", "{DA2783A2-2A4F-41B7-B9D6-760C10BD94A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimumAddtoMakeParenthesesValid", "StackPattern\MinimumAddtoMakeParenthesesValid\MinimumAddtoMakeParenthesesValid.csproj", "{36B125B5-89E6-4AAA-8AEA-77923DE59975}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -305,5 +307,9 @@ Global
 		{DA2783A2-2A4F-41B7-B9D6-760C10BD94A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DA2783A2-2A4F-41B7-B9D6-760C10BD94A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DA2783A2-2A4F-41B7-B9D6-760C10BD94A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36B125B5-89E6-4AAA-8AEA-77923DE59975}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36B125B5-89E6-4AAA-8AEA-77923DE59975}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36B125B5-89E6-4AAA-8AEA-77923DE59975}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36B125B5-89E6-4AAA-8AEA-77923DE59975}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

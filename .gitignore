@@ -153,4 +153,4 @@ fabric.properties
 !.idea/codeStyles
 !.idea/runConfigurations
 
-# End of https://www.toptal.com/developers/gitignore/api/jetbrains+all
+`*.DotSettings.user`

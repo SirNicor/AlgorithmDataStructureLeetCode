@@ -5,8 +5,7 @@ A personal collection of algorithm implementations, fundamental data structures,
 I use this repository to practice problem-solving patterns, analyze time and space complexity, and keep core computer science concepts sharp.
 
 ## Repository Structure
-
-- **`BinarySearch`**: Variations of binary search, plus classic sorting algorithms (Merge Sort, Quick Sort) and mathematical implementations (Euclidean algorithm, Factorial).
+- **`StandartAlgo`**: classic sorting algorithms (Merge Sort, Quick Sort) and mathematical implementations (Euclidean algorithm, Factorial).
 - **`DataStructure`**: From-scratch implementations of core data structures (e.g., Hash Tables) to understand their internal mechanics, memory allocation, and edge cases without relying on built-in libraries.
 - **`LeetCode`**: Solutions to algorithmic problems, grouped by pattern or topic. 
 
